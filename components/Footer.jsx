@@ -24,7 +24,7 @@ export default function Footer() {
                     <div className="footer-col footer-info">
                         <div className="info-block">
                             <h4 className="info-title">TÉLÉPHONE</h4>
-                            <p className="info-text">03 84 28 69 77</p>
+                            <p className="info-text">06 18 84 90 90</p>
                         </div>
 
                         <div className="info-block">
